@@ -2,5 +2,5 @@ def hello_world():
     print("Hello, World!")
 
 
-if_name_=="_main_":
+if __name__=="__main__":
     hello_world()
